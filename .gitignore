@@ -107,6 +107,7 @@
 !/tigris/
 !/cc-switch/
 !/siyuan/
+!/photoshop/
 # Step 5: Inside each software dir, ignore everything (including dotfiles)
 /gimp/*
 /gimp/.*
@@ -224,9 +225,12 @@
 /cc-switch/.*
 /siyuan/*
 /siyuan/.*
+/photoshop/*
+/photoshop/.*
 
 # Step 6: ...except agent-harness/
 !/gimp/agent-harness/
+!/photoshop/agent-harness/
 !/blender/agent-harness/
 !/inkscape/agent-harness/
 !/audacity/agent-harness/
